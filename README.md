@@ -1,9 +1,11 @@
+
+
 # Ed25519
 Solidity implementation of Ed25519 verification
 
 ## Test
 ```bash
-yarn & yarn test
+yarn && yarn test
 ```
 
 ## Usage
